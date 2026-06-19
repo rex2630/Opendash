@@ -21,6 +21,6 @@ Fork it, star it, or just reach out if you have ideas.
 This project adapts protocol details and endpoint translations from the following repositories:
 
 - Action-Cam-Hacking: https://github.com/lr-m/Action-Cam-Hacking
-- Opendash (original reference): https://github.com/rex2630/Opendash
+- Opendash (original reference): https://github.com/KooduXA/Opendash
 
 Icon: app icon is a custom, simple vector created for this project (free to use).
